@@ -1,6 +1,8 @@
 ## PR 양식
 <img src="https://github.com/dailyco/problem-solving/blob/dev/assets/img/issue_example.png" alt="atomic_design" width="1000"><br/>
 
+<br/>
+
 ### 1. 제목
 ```mkdown
 [문제 풀이 상태] {문제 플랫폼}.{문제 이름}
