@@ -1,5 +1,5 @@
 ## Issue 양식
-<img src="https://bradfrost.com/wp-content/uploads/2013/06/atomic-design.png" alt="atomic_design" width="400"><br/>
+<img src="https://github.com/dailyco/problem-solving/blob/dev/assets/img/issue_example.png" alt="atomic_design" width="1000"><br/>
 
 ### 1. 제목
 **[Category] 알고리즘 문제 이름 (알고리즘/자료구조 유형)**
