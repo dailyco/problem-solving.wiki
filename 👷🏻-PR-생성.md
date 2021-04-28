@@ -10,6 +10,8 @@
 __comment__
 issue number : Closes [#{issue-number}]
 ```
+- 문제 풀이 상태는 시작전/진행중/완료 로 나타낸다.
+- issue-number는 Github의 issue를 발급하고 생성된 번호를 사용한다.
 
 <br/>
 
