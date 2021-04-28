@@ -10,11 +10,11 @@
 - PR은 Merge 전 Reviewer의 approve가 필요하다.
 
 ### versioning branch
-`[#problem_set].[#yearweek].[#problem]` 형식
+`[#yearweek].[#problem_set].[#subproblem_set]` 형식
 - version을 나타내는 브랜치
-- [#problem_set] : 문제 set 번호
 - [#yearweek] : 년도
-- [#problem] : 문제 번호 (자동으로 +1)
+- [#problem_set] : 문제 set 번호
+- [#subproblem_set] : 서브 문제 set 번호
 
 <br/>
 
