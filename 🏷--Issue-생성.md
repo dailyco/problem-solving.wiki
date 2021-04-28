@@ -16,4 +16,4 @@
 <br/>
 
 ### 3. Assignees
-자기자신으로 할당
+자기자신(github id)으로 할당
