@@ -1,14 +1,20 @@
 ## ↲↳ Branching
+```
+- main
+- dev
+- [versioning]
+  L [github id]
+````
 - branch는 기본적으로 `Kebab case`로 작성한다.
 - [github id] → [versioning] → dev → main
 - PR은 Merge 전 Reviewer의 approve가 필요하다.
 
-```
-- main
-- dev
-- versioning
-  L [github id]
-````
+### versioning branch
+`[#problem_set].[#yearweek].[#problem]` 형식
+- version을 나타내는 브랜치
+- [#problem_set] : 문제 set 번호
+- [#yearweek] : 년도
+- [#problem] : 문제 번호 (자동으로 +1)
 
 <br/>
 
