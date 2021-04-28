@@ -1,6 +1,6 @@
 ## ↲↳ Branching
 - branch는 기본적으로 `Kebab case`로 작성한다.
-- [github id] →[versioning] → dev → main
+- [github id] → [versioning] → dev → main
 - PR은 Merge 전 Reviewer의 approve가 필요하다.
 
 ```
