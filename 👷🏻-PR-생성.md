@@ -1,5 +1,5 @@
 ## PR 양식
-<img src="https://github.com/dailyco/problem-solving/blob/dev/assets/img/PR_example.png" alt="atomic_design" width="1000"><br/>
+<img src="https://github.com/dailyco/problem-solving/blob/dev/assets/img/PR_example.png" alt="PR_example" width="1000"><br/>
 
 <br/>
 
