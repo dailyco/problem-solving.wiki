@@ -2,7 +2,9 @@
 <img src="https://github.com/dailyco/problem-solving/blob/dev/assets/img/issue_example.png" alt="atomic_design" width="1000"><br/>
 
 ### 1. 제목
-**[Category] 알고리즘 문제 이름 (알고리즘/자료구조 유형)**
+```
+[Category] 알고리즘 문제 이름 (알고리즘/자료구조 유형)
+```
 
 <br/>
 
