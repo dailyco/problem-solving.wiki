@@ -1,15 +1,16 @@
 ## ↲↳ Branching
-- branch는 `Kebab case`로 작성한다.
-- feature -> develop -> release -> master
-- Pull Request는 Merge 전 Reviewer의 approve가 필요하다.
+- branch는 기본적으로 `Kebab case`로 작성한다.
+- [github id] →[versioning] → dev → main
+- PR은 Merge 전 Reviewer의 approve가 필요하다.
 
 ```
-- master
-- release
-- develop
-  - [feature, fix, error(bug)]/{desc...}
+- main
+- dev
+- versioning
+  L [github id]
 ````
 
+<br/>
 
 ## 🗂 Location
 ```
@@ -40,3 +41,11 @@
 해결시간: [문제해결시간 HH:MM]
 ```
 
+<br/>
+
+## 📮 Commit Message
+```
+[문제 풀이 상태] {문제 플랫폼}.{문제 이름} [#{issue-number}]
+```
+- 문제 풀이 상태는 PRE/ING/END 로 나타낸다.
+- issue-number는 Github의 issue를 발급하고 생성된 번호를 사용한다.
