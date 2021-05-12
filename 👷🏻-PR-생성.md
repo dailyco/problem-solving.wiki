@@ -67,4 +67,4 @@ __comment__
 <br/>
 
 ### Assignees
-repository의 master에게 할당
+한 문제 set을 모두 푼 자기자신 (github id)에게 할당
