@@ -1,3 +1,4 @@
-| 알고리즘 / 자료구조 유형 | 난이도 | 최근 확인 날짜 | 문제 | 언어 |
-| ------------- | ------------- | ------------- | ------------- | :-------------:|
-|  | Level | 2021.05.13 | []() | [cpp]() |
+| 난이도 | 최근 확인 날짜 | 문제 | 언어 |
+| ------------- | ------------- | ------------- | :-------------:|
+| Level 2 | 2021.05.13 | [괄호 변환](https://programmers.co.kr/learn/courses/30/lessons/60057) | [cpp](https://github.com/dailyco/problem-solving/blob/problem-set/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2020_KAKAO_BLIND_RECRUITMENT/%EA%B4%84%ED%98%B8_%EB%B3%80%ED%99%98/dailyco.cpp) |
+| Level 2 | 2021.05.13 | [문자열 압축](https://programmers.co.kr/learn/courses/30/lessons/60057) | [cpp](https://github.com/dailyco/problem-solving/blob/problem-set/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2020_KAKAO_BLIND_RECRUITMENT/%EB%AC%B8%EC%9E%90%EC%97%B4_%EC%95%95%EC%B6%95/dailyco.cpp) |
