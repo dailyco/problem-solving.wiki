@@ -1,5 +1,18 @@
-- **1 Day 1 Commit 1 Problem**
+### **1 Day 1 Commit 1 Problem**
+
 - 한 문제를 여러가지로 푸는 방법 고민하기
 - 한 문제당 고민은 60분을 넘기지 않도록 한다
 - 60내에 문제를 풀지못하면 솔루션을 찾아보고 정리해서 나만의 코드로 완성하기
-- 문제를 풀고 Time complexity와 Space complexity 정리하기
+- 문제를 풀고 PS note 작성하기
+- 문제를 풀었든, 풀지 못했든 다른 사람의 코드 보기
+
+<br/>
+
+## ✏️ PS Note
+- 코드
+- 간단한 해법
+- 접근 방법
+- 해법을 찾는데 결정적 깨달음
+- 한 번에 맞추지 못했을 경우 오답 원인
+- Time complexity
+- Space complexity
